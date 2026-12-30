@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/skills/
+!/skills/tekla-design-review/
+!/skills/tekla-design-review/SKILL.md
+!/skills/tekla-design-review/agents/
+!/skills/tekla-design-review/agents/openai.yaml
+!/skills/tekla-design-review/scripts/
+!/skills/tekla-design-review/scripts/review.py
