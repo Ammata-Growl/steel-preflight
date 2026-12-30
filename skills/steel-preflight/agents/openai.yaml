@@ -1,0 +1,4 @@
+interface:
+  display_name: "Steel Preflight"
+  short_description: "Screen IFC steel and survey DXFs for design issues"
+  default_prompt: "Use $steel-preflight to check my steel model and survey files, highlight what needs review and list what could not be checked."

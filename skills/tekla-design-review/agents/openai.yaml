@@ -1,4 +1,0 @@
-interface:
-  display_name: "Tekla Design Review"
-  short_description: "Screen IFC steel and survey DXFs for design issues"
-  default_prompt: "Use $tekla-design-review to check my steel model and survey files, highlight what needs review and list what could not be checked."

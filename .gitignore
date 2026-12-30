@@ -2,9 +2,11 @@
 !/.gitignore
 !/README.md
 !/skills/
-!/skills/tekla-design-review/
-!/skills/tekla-design-review/SKILL.md
-!/skills/tekla-design-review/agents/
-!/skills/tekla-design-review/agents/openai.yaml
-!/skills/tekla-design-review/scripts/
-!/skills/tekla-design-review/scripts/review.py
+!/skills/steel-preflight/
+!/skills/steel-preflight/SKILL.md
+!/skills/steel-preflight/agents/
+!/skills/steel-preflight/agents/openai.yaml
+!/skills/steel-preflight/scripts/
+!/skills/steel-preflight/scripts/review.py
+!/skills/steel-preflight/examples/
+!/skills/steel-preflight/examples/survey.dxf
